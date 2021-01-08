@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask
 from controllers import register_blueprints
 
